@@ -1,0 +1,16 @@
+{
+  "frames": {
+    "caminar_0": { "frame": { "x": 0,   "y": 0, "w": 105, "h": 36 } },
+    "caminar_1": { "frame": { "x": 105, "y": 0, "w": 105, "h": 36 } },
+    "caminar_2": { "frame": { "x": 210, "y": 0, "w": 105, "h": 36 } },
+    "caminar_3": { "frame": { "x": 315, "y": 0, "w": 105, "h": 36 } },
+    "caminar_4": { "frame": { "x": 420, "y": 0, "w": 105, "h": 36 } },
+    "caminar_5": { "frame": { "x": 525, "y": 0, "w": 105, "h": 36 } },
+    "caminar_6": { "frame": { "x": 630, "y": 0, "w": 105, "h": 36 } }
+  },
+  "meta": {
+    "image": "nino_sheet.png",
+    "size": { "w": 735, "h": 36 },
+    "scale": "1"
+  }
+}
